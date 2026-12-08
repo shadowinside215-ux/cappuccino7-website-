@@ -712,15 +712,12 @@ function HeroManager({ settings, cloudName, uploadPreset }: any) {
         <div className="space-y-4">
           <label className="text-xs font-bold uppercase text-gray-400">Hero Main Media (Image or Video)</label>
           <div className="aspect-video bg-warm-bg rounded-[32px] overflow-hidden relative group">
-            {settings?.heroVideo && settings.heroVideo.trim() ? (
+            {settings?.heroVideo && settings.heroVideo.trim() && !settings.heroVideo.includes('dv9ydi5xqt6jo0u9oddk') ? (
               <video src={settings.heroVideo.trim()} autoPlay loop muted playsInline className="w-full h-full object-cover" />
             ) : settings?.heroImage && typeof settings.heroImage === 'string' && settings.heroImage.trim() && !settings.heroImage.includes('1554118811-1e0d58224f24') ? (
               <img src={settings.heroImage.trim()} className="w-full h-full object-cover" />
             ) : (
-              <div className="w-full h-full flex flex-col items-center justify-center bg-espresso-dark/10 text-gray-400">
-                <Upload size={32} className="mb-2 text-coffee-brown" />
-                <span className="text-xs font-bold uppercase tracking-wider">No Hero Media</span>
-              </div>
+              <video src="/assets/aistudio/Transforming_reference_image_of___b2e6be34_t0-3.2_1080p_7315eefa.mp4" autoPlay loop muted playsInline className="w-full h-full object-cover" />
             )}
             {isUploading && (
               <div className="absolute inset-0 bg-black/60 flex flex-col items-center justify-center text-white z-20">

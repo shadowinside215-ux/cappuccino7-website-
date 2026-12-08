@@ -3,6 +3,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
 }
 
 @theme {
@@ -18,7 +26,9 @@ html {
 
 @layer base {
   body {
-    @apply font-sans bg-warm-bg text-espresso-dark;
+    @apply font-sans bg-warm-bg text-espresso-dark overflow-x-hidden;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
   }
 }
 
